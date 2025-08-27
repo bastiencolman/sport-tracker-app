@@ -1,0 +1,5 @@
+{
+  "appId": "com.sporttracker.app",
+  "appName": "Sport Tracker",
+  "webDir": "dist"
+}
